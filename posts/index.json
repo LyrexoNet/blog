@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "slug": "t490s-to-7400",
+    "title": "Moving My Fedora Installation From a ThinkPad T490s to a Latitude 7400",
+    "date": "2026-12-03",
+    "category": "Linux",
+    "description": "I’m moving my existing Fedora installation from a Lenovo ThinkPad T490s to a Dell Latitude 7400 using a full Rescuezilla backup."
+  }
+]
